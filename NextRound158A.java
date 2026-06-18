@@ -12,7 +12,7 @@ public class NextRound158A {
             participantScores[i] = sc.nextInt();
         }
 
-        int highestScore = participantScores[highScoreParticipantPlace - 1];
+        int highestScore = participantScores[highScoreParticipantfPlace - 1];
         int count = 0;
         for (int i = 0; i < participants; i++) {
             if (participantScores[i] >= highestScore && participantScores[i] != 0) {
